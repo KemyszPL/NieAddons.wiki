@@ -1,1 +1,1 @@
-PLaceholder until i fuigre this out
+<a href="https://github.com/KemyszPL/NieAddons/wiki">Home</a>
